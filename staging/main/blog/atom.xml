@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>http://ciroh.org/staging/main/blog</id>
     <title>CIROH Hub Blog</title>
-    <updated>2026-12-15T00:00:00.000Z</updated>
+    <updated>2026-12-17T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="http://ciroh.org/staging/main/blog"/>
     <subtitle>CIROH Hub Blog</subtitle>
@@ -11,7 +11,7 @@
         <title type="html"><![CDATA[AWS re:Invent 2026: Key Insights for Research Infrastructure]]></title>
         <id>http://ciroh.org/staging/main/blog/aws-reinvent-2026</id>
         <link href="http://ciroh.org/staging/main/blog/aws-reinvent-2026"/>
-        <updated>2026-12-15T00:00:00.000Z</updated>
+        <updated>2026-12-17T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Takeaways from AWS re:Invent 2026 on running and trusting SI agents at scale, the launches worth watching, and CIROH Cyberinfrastructure's path from cloud-native to SI-native.]]></summary>
         <content type="html"><![CDATA[<figure style="text-align:center"><img src="http://ciroh.org/staging/main/img/blog/2026-12-aws-reinvent/AWS_2026_blog_pic_0.jpg" alt="AWS re:Invent sign surrounded by colorful patterned cubes in a conference hall." style="max-width:100%"><figcaption><em>AWS re<!-- -->:Invent<!-- --> 2026 in Las Vegas.</em></figcaption></figure>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="from-building-agents-to-trusting-them">From Building Agents to Trusting Them<a href="http://ciroh.org/staging/main/blog/aws-reinvent-2026#from-building-agents-to-trusting-them" class="hash-link" aria-label="Direct link to From Building Agents to Trusting Them" title="Direct link to From Building Agents to Trusting Them" translate="no">​</a></h2>
@@ -62,7 +62,7 @@
         <title type="html"><![CDATA[Bridging Gaps in R2O: CIROH Hydroinformatics Featured in Journal of the American Water Resources Association]]></title>
         <id>http://ciroh.org/staging/main/blog/jawra-r2o-gaps</id>
         <link href="http://ciroh.org/staging/main/blog/jawra-r2o-gaps"/>
-        <updated>2026-12-15T00:00:00.000Z</updated>
+        <updated>2026-12-17T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[The U.S. National Water Model (NWM) produces streamflow forecasts for 2.7 million river reaches, generating roughly five terabytes of output daily. CIROH hydroinformatics researchers worked to make that data accessible and operationally available, and their efforts have now been highlighted in JAWRA.]]></summary>
         <content type="html"><![CDATA[<p>The U.S. National Water Model produces an overwhelming amount of data,
 with its coverage of 2.7 million river reaches producing about five
@@ -148,12 +148,13 @@ Advances in Hydroinformatics</a>".</p>
         <title type="html"><![CDATA[CIROH 2026 Science Meeting: The Next Horizon — From Forecast to Impact]]></title>
         <id>http://ciroh.org/staging/main/blog/ciroh-2026-science-meeting</id>
         <link href="http://ciroh.org/staging/main/blog/ciroh-2026-science-meeting"/>
-        <updated>2026-12-15T00:00:00.000Z</updated>
+        <updated>2026-12-17T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[At the fifth annual CIROH Science Meeting under the theme The Next Horizon: From Forecast to Impact, researchers, NOAA and federal partners, students, industry, and nonprofit organizations gathered for four days of scientific exchange, collaboration, and discussions shaping the future of hydrologic research and operational water prediction.]]></summary>
-        <content type="html"><![CDATA[<figure style="text-align:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/2026_CIROH_Science_Meeting_Panoramic.jpeg" alt="Group photo from the CIROH science meeting" style="max-width:100%"><figcaption><em>Group photo from the CIROH science meeting</em></figcaption></figure>
+        <content type="html"><![CDATA[<figure style="text-align:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/2026_CIROH_Science_Meeting_Panoramic.jpeg" alt="Group photo from the CIROH Science Meeting" style="max-width:100%"><figcaption><em>Group photo from the CIROH Science Meeting</em></figcaption></figure>
 <p>The fifth annual CIROH Science Meeting brought together more than 340 participants representing 53 affiliations at The University of Alabama in Tuscaloosa, September 14–17, 2026. Under the theme The Next Horizon: From Forecast to Impact, researchers, NOAA and federal partners, students, industry, and nonprofit organizations gathered for four days of scientific exchange, collaboration, and discussions shaping the future of hydrologic research and operational water prediction.</p>
 <p>Explore this year's <a href="https://alabama.box.com/s/xkydmv4jaxrl0m707grtkg1uafbacf3a" target="_blank" rel="noopener noreferrer" class="">presentations, agenda, and Zoom recordings.</a></p>
-<div class="carousel-root" tabindex="0"><div class="carousel carousel-slider" style="width:100%"><ul class="control-dots"><li class="dot selected" value="0" role="button" tabindex="0" aria-label="slide item 1"></li><li class="dot" value="1" role="button" tabindex="0" aria-label="slide item 2"></li><li class="dot" value="2" role="button" tabindex="0" aria-label="slide item 3"></li></ul><button type="button" aria-label="previous slide / item" class="control-arrow control-prev"></button><div class="slider-wrapper axis-horizontal"><ul class="slider animated" style="-webkit-transform:translate3d(-100%,0,0);-ms-transform:translate3d(-100%,0,0);-o-transform:translate3d(-100%,0,0);transform:translate3d(-100%,0,0);-webkit-transition-duration:350ms;-moz-transition-duration:350ms;-o-transition-duration:350ms;transition-duration:350ms;-ms-transition-duration:350ms"><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/CIROH_Annual_Science%20_Meeting_Save_the_Date_2027.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="CIROH Annual Science Meeting Save the Date 2027"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Best_in_5_Award.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Best in 5 Award"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Distinguished_Speaker_Fred_Ogden.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Distinguished Speaker Fred Ogden"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/CIROH_Annual_Science%20_Meeting_Save_the_Date_2027.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="CIROH Annual Science Meeting Save the Date 2027"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Best_in_5_Award.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Best in 5 Award"></div></li></ul></div><button type="button" aria-label="next slide / item" class="control-arrow control-next"></button></div></div>
+<!-- -->
+<div class="carousel-root" tabindex="0"><div class="carousel carousel-slider" style="width:100%"><ul class="control-dots"><li class="dot selected" value="0" role="button" tabindex="0" aria-label="slide item 1"></li><li class="dot" value="1" role="button" tabindex="0" aria-label="slide item 2"></li></ul><button type="button" aria-label="previous slide / item" class="control-arrow control-prev"></button><div class="slider-wrapper axis-horizontal"><ul class="slider animated" style="-webkit-transform:translate3d(-100%,0,0);-ms-transform:translate3d(-100%,0,0);-o-transform:translate3d(-100%,0,0);transform:translate3d(-100%,0,0);-webkit-transition-duration:350ms;-moz-transition-duration:350ms;-o-transition-duration:350ms;transition-duration:350ms;-ms-transition-duration:350ms"><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Distinguished_Speaker_Fred_Ogden.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Distinguished Speaker Fred Ogden"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Best_in_5_Award.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Best in 5 Award"></div></li><li class="slide"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Distinguished_Speaker_Fred_Ogden.jpg" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Distinguished Speaker Fred Ogden"></div></li><li class="slide selected previous"><div style="display:flex;justify-content:center;align-items:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/Best_in_5_Award.png" style="width:auto;max-height:500px;border-radius:8px;box-shadow:0 4px 8px rgba(0, 0, 0, 0.1)" alt="Best in 5 Award"></div></li></ul></div><button type="button" aria-label="next slide / item" class="control-arrow control-next"></button></div></div>
 <!-- -->
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="meeting-highlights">Meeting Highlights<a href="http://ciroh.org/staging/main/blog/ciroh-2026-science-meeting#meeting-highlights" class="hash-link" aria-label="Direct link to Meeting Highlights" title="Direct link to Meeting Highlights" translate="no">​</a></h2>
 <p>The meeting featured <strong>86 presentations, 43 posters, two keynote speakers, and one distinguished lecture</strong>, with 20 sessions highlighting advances in hydrologic prediction, modeling, hydroinformatics, decision support, and research-to-operations.</p>
@@ -177,7 +178,8 @@ Advances in Hydroinformatics</a>".</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="looking-ahead">Looking Ahead<a href="http://ciroh.org/staging/main/blog/ciroh-2026-science-meeting#looking-ahead" class="hash-link" aria-label="Direct link to Looking Ahead" title="Direct link to Looking Ahead" translate="no">​</a></h2>
 <p>The meeting strengthened partnerships across CIROH's research and operational communities, showcased scientific progress, and identified opportunities to translate innovation into improved water prediction and decision-support capabilities.</p>
 <p>Thank you to everyone who contributed to making the 2026 Science Meeting a success.</p>
-<p><strong>Here's to CIROH's next five years — from forecast to impact!</strong></p>]]></content>
+<p><strong>Here's to CIROH's next five years — from forecast to impact!</strong></p>
+<div class="hero-image" style="text-align:center"><img src="http://ciroh.org/staging/main/img/blog/2026-10-science-meeting/CIROH_Annual_Science%20_Meeting_Save_the_Date_2027.png" alt="CIROH 2026 Science Meeting Save the Date Flyer" style="width:100%"></div>]]></content>
         <author>
             <name>Pia van Benthem</name>
             <uri>https://www.linkedin.com/in/pia-van-benthem/</uri>
@@ -185,6 +187,10 @@ Advances in Hydroinformatics</a>".</p>
         <author>
             <name>Lexie Dyar</name>
             <uri>https://www.linkedin.com/in/alexandriadyar</uri>
+        </author>
+        <author>
+            <name>Steven Burian</name>
+            <uri>https://eng.ua.edu/eng-directory/dr-steven-burian/</uri>
         </author>
         <category label="Blog" term="Blog"/>
         <category label="CIROH" term="CIROH"/>
